@@ -1,0 +1,22 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+
+
+<div class="text-center">
+    <h1 id="hello_world" class="display-4 green-text" onmouseover="newColor()" onmouseout="oldColor()">Hello, World</h1>
+    <br />
+    <p>Below you will find one of my favorite music videos:</p>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/tXQpDDcrN-w?si=wmvHYBrcJq9DWHID" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+<br />
+<p>
+    <button onclick="myMove()">Click me to see some animation!</button>
+</p>
+<br />
+<div id="myContainer">
+    <div id="myAnimation"></div>
+</div>
